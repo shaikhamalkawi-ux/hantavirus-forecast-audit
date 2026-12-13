@@ -64,3 +64,14 @@ Download [both tools and their examples as one ZIP](app/forecast_audit_tools_R30
 - [Fixed-forecast comparison (R3)](app/forecast_comparison_audit.html): twelve observed counts and two fixed forecasts, annual/allocation loss components, exact conditional movement bounds, integer loss/reversal thresholds and a witness. Includes the licensed Finnish 2024 example, Excel/CSV templates and local import/export. The pair alone cannot identify library opportunity.
 
 See [application instructions](app/README.md) and the [data-free Python reference engine](math/robustness.py). The ZIP also includes a runnable Finnish example check. Browser and Python results were compared on 32 private test cases; only the licensed Finnish example and blank templates are released here. This does not provide the restricted-data full-study replay. No Chinese or Korean source records or private empirical ledgers were added. Direct file:// launch is not independently verified in the managed browser; the HTML, local input and output actions were tested in Chromium. No independent usability or clinical evaluation was performed.
+
+## Browser toolkit — Ghassan Malkawi et al.
+
+GitHub Pages entry points (require an active Pages deployment):
+
+- [Surveillance Forecast Audit Toolkit](https://shaikhamalkawi-ux.github.io/hantavirus-forecast-audit/Ghassan_Malkawi/)
+- [Historical Forecast Audit — Ghassan Malkawi](https://shaikhamalkawi-ux.github.io/hantavirus-forecast-audit/Ghassan_Malkawi/Historical_Forecast_Audit.html)
+- [Forecast Ranking Sensitivity — Ghassan Malkawi](https://shaikhamalkawi-ux.github.io/hantavirus-forecast-audit/Ghassan_Malkawi/Forecast_Ranking_Sensitivity.html)
+- [Offline toolkit ZIP](https://shaikhamalkawi-ux.github.io/hantavirus-forecast-audit/Ghassan_Malkawi/Forecast_Audit_Toolkit_R30.zip)
+
+The author-named directory serves byte-identical copies of the R30 public applications and toolkit ZIP; the original repository paths and fixed scientific snapshot remain available. Calculations remain local to the browser.
