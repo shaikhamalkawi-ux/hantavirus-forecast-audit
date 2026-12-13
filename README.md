@@ -81,3 +81,7 @@ The author-named directory serves byte-identical copies of the R30 public applic
 Annual-total and monthly-allocation errors and ranking sensitivity in hantavirus-related surveillance forecasts. Ghassan Malkawi, Ahmed Elsayed, Nazihah Ahmad, and Yan Liang.
 
 The current browser interfaces display the paper title and authors. [Download the matching offline toolkit](app/Forecast_Audit_Toolkit_R30_PaperTitle.zip). This is a display-only update; the frozen R30 scientific snapshot and original ZIP remain unchanged.
+
+## R32: temporal-constrained ranking sensitivity
+
+Application 2 now adds one-step reassignment of original notifications under a selectable range (1–11 months) and direction. It retains the unrestricted diagnostics. The historical-window application is unchanged. [Download the current R32 offline toolkit](app/Forecast_Audit_Toolkit_R32.zip), [user guide](app/README_R32.md), [temporal reference engine](math/temporal.py). The example is licensed Finnish aggregate data; no restricted Chinese or Korean observations, full empirical ledgers or manuscript files have been added. Earlier R30 files and immutable snapshots remain accessible. The new module reports count thresholds and the distance of the returned witness, not a general minimum-distance solver. It does not establish actual reporting-error mechanisms.
