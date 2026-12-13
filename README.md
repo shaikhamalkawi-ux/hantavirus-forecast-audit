@@ -75,3 +75,9 @@ GitHub Pages entry points (require an active Pages deployment):
 - [Offline toolkit ZIP](https://shaikhamalkawi-ux.github.io/hantavirus-forecast-audit/Ghassan_Malkawi/Forecast_Audit_Toolkit_R30.zip)
 
 The author-named directory serves byte-identical copies of the R30 public applications and toolkit ZIP; the original repository paths and fixed scientific snapshot remain available. Calculations remain local to the browser.
+
+### Companion research paper
+
+Annual-total and monthly-allocation errors and ranking sensitivity in hantavirus-related surveillance forecasts. Ghassan Malkawi, Ahmed Elsayed, Nazihah Ahmad, and Yan Liang.
+
+The current browser interfaces display the paper title and authors. [Download the matching offline toolkit](app/Forecast_Audit_Toolkit_R30_PaperTitle.zip). This is a display-only update; the frozen R30 scientific snapshot and original ZIP remain unchanged.
